@@ -1,0 +1,11 @@
+{
+  "name": "biq-vercel-guarded-brief",
+  "version": "0.1.0",
+  "private": true,
+  "description": "One-shot human-approved Blockchain IQ x402 market briefing for Vercel AI SDK",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test", "quote": "node src/cli.js quote", "sample": "node src/cli.js sample", "paid": "node src/cli.js paid" },
+  "dependencies": { "ai": "7.1.18", "@x402/core": "2.34.0", "@x402/evm": "2.34.0", "viem": "2.58.14", "zod": "4.6.7" }
+}
